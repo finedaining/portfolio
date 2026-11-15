@@ -1,0 +1,24 @@
+/* 세이브 더 칠드런 상세 — 공통(nav·슬라이드·스크롤)은 slideKit.css */
+
+/* 표지: Problem / Action / Result */
+.stc__par {
+  position: absolute;
+  display: flex; flex-direction: column; gap: 17px;
+}
+.stc__par-item { position: relative; }
+.stc__par-h {
+  position: absolute; left: 0; top: 0; margin: 0;
+  height: 99px;
+  display: flex; align-items: center;
+  font-size: 40px; font-weight: 700; letter-spacing: -0.16px; color: #000;
+}
+.stc__par-b {
+  position: absolute; left: 0; top: 70px; margin: 0;
+  height: 191px;
+  display: flex; flex-direction: column; justify-content: center;
+  line-height: 28px; letter-spacing: -0.072px;
+}
+.stc__par-b b { font-weight: 600; }
+
+/* 메인 슬라이드 스크롤 안내: 로고 레드 */
+.sk__scroll-hint.stc__hint { background: #da291c; color: #fff; }

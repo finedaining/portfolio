@@ -1,0 +1,15 @@
+/* 두드림 상세 — 공통(nav·슬라이드)은 slideKit.css */
+
+.dd__tx { position: absolute; margin: 0; white-space: nowrap; }
+.dd__inter { font-family: 'Inter', 'Pretendard', sans-serif; }
+
+/* 본문: 줄 높이 28px, 줄바꿈은 코드에서 직접 */
+.dd__body {
+  position: absolute; margin: 0; white-space: nowrap;
+  font-size: 19.848px; line-height: 28px; letter-spacing: -0.0794px; color: #000;
+}
+.dd__body p { margin: 0; }
+.dd__body b { font-weight: 700; }
+
+/* 스크롤 안내 버튼: 두드림 딥 블루 그레이 */
+.sk__scroll-hint.dd__hint { background: #2c3e50; color: #fff; }

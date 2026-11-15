@@ -1,14 +1,14 @@
 import { useState, useEffect, useLayoutEffect, useRef } from 'react'
 import { TbBrandReact, TbBrandCss3, TbBrandJavascript } from 'react-icons/tb'
 import ToggleButtonGroup from './components/ToggleButtonGroup'
-import DonghaeWebsite from './projects/DonghaeWebsite'
-import CathKidstonWebsite from './projects/CathKidstonWebsite'
-import SaveTheChildrenWebsite from './projects/SaveTheChildrenWebsite'
-import KanuWebsite from './projects/KanuWebsite'
-import JiguJavaWebsite from './projects/JiguJavaWebsite'
-import InobelWebsite from './projects/InobelWebsite'
-import DodreamWebsite from './projects/DodreamWebsite'
-import VintageHouseWebsite from './projects/VintageHouseWebsite'
+import DonghaeDetail from './projects/DonghaeDetail'
+import CathKidstonDetail from './projects/CathKidstonDetail'
+import SaveTheChildrenDetail from './projects/SaveTheChildrenDetail'
+import KanuDetail from './projects/KanuDetail'
+import JiguJavaDetail from './projects/JiguJavaDetail'
+import InobelDetail from './projects/InobelDetail'
+import DoodreamDetail from './projects/DoodreamDetail'
+import VintageHouseDetail from './projects/VintageHouseDetail'
 import './App.css'
 
 const PROJECTS = [
@@ -419,14 +419,14 @@ function Contact() {
 }
 
 const PROJECT_PAGE_MAP = {
-  1: (back) => <DonghaeWebsite onBack={back} />,
-  2: (back) => <CathKidstonWebsite onBack={back} />,
-  3: (back) => <JiguJavaWebsite onBack={back} />,
-  4: (back) => <InobelWebsite onBack={back} />,
-  5: (back) => <DodreamWebsite onBack={back} />,
-  6: (back) => <VintageHouseWebsite onBack={back} />,
-  7: (back) => <SaveTheChildrenWebsite onBack={back} />,
-  8: (back) => <KanuWebsite onBack={back} />,
+  1: (back) => <DonghaeDetail onBack={back} />,
+  2: (back) => <CathKidstonDetail onBack={back} />,
+  3: (back) => <JiguJavaDetail onBack={back} />,
+  4: (back) => <InobelDetail onBack={back} />,
+  5: (back) => <DoodreamDetail onBack={back} />,
+  6: (back) => <VintageHouseDetail onBack={back} />,
+  7: (back) => <SaveTheChildrenDetail onBack={back} />,
+  8: (back) => <KanuDetail onBack={back} />,
 }
 
 if ('scrollRestoration' in history) history.scrollRestoration = 'manual'
@@ -460,8 +460,9 @@ export default function App() {
   }, [page])
 
   // 페이지 끝 스크롤 시 다음 프로젝트로 이동 (순환)
+  // 동해관광(1)·캐스키드슨(2)·지구자바(3)·세이브더칠드런(7)·카누(8)·이노벨(4)·두드림(5)·빈티지하우스(6)는 슬라이드 안에서 스크롤하므로 자동 이동을 쓰지 않는다
   useEffect(() => {
-    if (page === null) return
+    if (page === null || page === 1 || page === 2 || page === 3 || page === 4 || page === 5 || page === 6 || page === 7 || page === 8) return
     const idx = PAGE_IDS.indexOf(page)
     const nextId = PAGE_IDS[(idx + 1) % PAGE_IDS.length]
 

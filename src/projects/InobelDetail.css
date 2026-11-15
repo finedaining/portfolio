@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&display=swap');
+
+/* 이노벨 상세 — 공통(nav·슬라이드·스크롤)은 slideKit.css */
+
+/* 스크롤 안내 버튼: 이노벨 오렌지 */
+.sk__scroll-hint.ib__hint--orange { background: #f68827; color: #fff; }
+.sk__scroll-hint.ib__hint--white  { background: #fff; color: #f68827; }
+
+/* 제목·라벨 텍스트는 한 줄로 */
+.ib__tx { position: absolute; margin: 0; white-space: nowrap; }
+
+/* 큰 제목: MAIN PAGE / DETAIL PAGE */
+.ib__big {
+  position: absolute; white-space: pre;
+  font-family: 'Abril Fatface', 'Playfair Display', serif;
+  font-size: 350px; line-height: 220px; font-weight: 400; letter-spacing: 0;
+}

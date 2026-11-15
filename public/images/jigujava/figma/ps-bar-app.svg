@@ -1,0 +1,21 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="301.128" height="36.3162" viewBox="0 0 301.128 36.3162" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="&#237;&#143;&#172;&#237;&#134;&#160;&#236;&#131;&#181;">
+<rect id="Rectangle 4573" x="0.56058" y="15.8873" width="288.584" height="4.53952" rx="2.26976" fill="#D9D9D9" stroke-width="0.648503" stroke="#B8B8B9"/>
+<rect id="Rectangle 4574" x="0.324251" y="15.5123" width="278.352" height="5.3515" rx="2.67575" fill="#007AFF" stroke-width="0.648503" stroke="#006BE0"/>
+<g id="Ellipse 844" filter="url(#filter0_d_0_35)">
+<circle cx="282.97" cy="18.1581" r="12.7755" fill="white" stroke-width="0.389102" stroke="#C4C4C4"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_0_35" x="264.812" y="0" width="36.3162" height="36.3162" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="2.59401"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_35"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_35" result="shape"/>
+</filter>
+</defs>
+</svg>

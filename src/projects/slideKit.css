@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&family=Noto+Sans:wght@100..900&display=swap');
+
+/* ── 페이지 바탕 ── */
+.sk__page { min-height: 100vh; background: #fff; }
+
+/* ── Nav ── */
+.sk__nav {
+  position: fixed; inset: 0 0 auto; z-index: 100;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 56px; height: 60px;
+  background: rgba(255,255,255,.88);
+  backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+}
+.sk__back {
+  font-family: 'Inter', sans-serif; font-size: 13px;
+  letter-spacing: .03em; color: #0F0E0D; cursor: pointer;
+  position: relative; padding-bottom: 2px;
+}
+.sk__back::after {
+  content: ''; position: absolute; bottom: 0; left: 0; right: 0;
+  height: 1px; background: #0F0E0D;
+  transform: scaleX(0); transform-origin: left; transition: transform .2s;
+}
+.sk__back:hover::after { transform: scaleX(1); }
+.sk__nav-logo {
+  font-family: 'Inter', sans-serif; font-size: 12px;
+  font-weight: 800; letter-spacing: .12em; text-transform: uppercase;
+}
+
+/* ═══════════════════════════════════════
+   슬라이드 (Figma 프레임 2082×1249)
+   --s : 화면 너비 / 2082  (JS에서 주입)
+═══════════════════════════════════════ */
+.sk__slides {
+  padding: 100px 40px 40px;        /* 상단 = 고정 nav 60px + 여백 40px */
+  display: flex; flex-direction: column;
+  gap: 24px;                       /* 슬라이드 사이 간격 */
+}
+
+.sk__slide {
+  position: relative;
+  width: 100%;
+  height: calc(var(--sh, 1249px) * var(--s, 1));
+  overflow: hidden;
+  border-radius: 20px;
+}
+.sk__canvas {
+  position: absolute; left: 0; top: 0;
+  width: var(--sw, 2082px); height: var(--sh, 1249px);
+  overflow: hidden;
+  transform-origin: 0 0;
+  transform: scale(var(--s, 1));
+  font-family: 'Pretendard', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #000;
+}
+
+/* 슬라이드 안 세로 스크롤 영역 */
+.sk__scroll {
+  position: absolute; inset: 0;
+  overflow-x: hidden; overflow-y: auto;
+  scrollbar-width: none;
+}
+.sk__scroll::-webkit-scrollbar { display: none; }
+.sk__scroll-hint {
+  position: absolute; right: 77px; bottom: 130px;
+  padding: 14px 36px; border-radius: 999px;
+  background: #0072bb; color: #fff;
+  font-family: 'Inter', sans-serif; font-size: 28px; font-weight: 600; letter-spacing: .08em;
+  pointer-events: none; transition: opacity .3s;
+}
+.sk__scroll-hint--light { background: #fff; color: #0072bb; }   /* 파란 배경 슬라이드용 */
+.sk__scroll-hint.is-hidden { opacity: 0; }
+
+/* Figma 서체: SF Pro / Noto Sans / Noto Sans KR */
+.sk__sf {
+  font-family: 'SF Pro Display', 'SF Pro', -apple-system, BlinkMacSystemFont, 'Inter', 'Pretendard', sans-serif;
+}
+.sk__noto    { font-family: 'Noto Sans', 'Noto Sans KR', 'Pretendard', sans-serif; }
+.sk__noto-kr { font-family: 'Noto Sans KR', 'Noto Sans', 'Pretendard', sans-serif; }
+
+@media (max-width: 900px) {
+  .sk__nav { padding: 0 20px; }
+  .sk__slides { padding: 80px 16px 16px; gap: 16px; }
+  .sk__slide { border-radius: 12px; }
+}

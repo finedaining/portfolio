@@ -1,0 +1,54 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="30.9969" height="7.15313" viewBox="0 0 30.9969 7.15313" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Core / Traffic Lights (Big Sur)">
+<g id="close">
+<g filter="url(#filter0_i_0_145)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M3.57656 7.15313C5.55184 7.15313 7.15313 5.55184 7.15313 3.57656C7.15313 1.60128 5.55184 0 3.57656 0C1.60128 0 0 1.60128 0 3.57656C0 5.55184 1.60128 7.15313 3.57656 7.15313Z" fill="#EE6A5F"/>
+</g>
+<path d="M3.57617 0.149414C5.46902 0.149414 7.0037 1.68337 7.00391 3.57617C7.00391 5.46915 5.46915 7.00391 3.57617 7.00391C1.68337 7.0037 0.149414 5.46902 0.149414 3.57617C0.149625 1.6835 1.6835 0.149625 3.57617 0.149414Z" stroke="#CE5347" stroke-width="0.298047"/>
+</g>
+<g id="minimize">
+<g filter="url(#filter1_i_0_145)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M15.4984 7.15313C17.4737 7.15313 19.075 5.55184 19.075 3.57656C19.075 1.60128 17.4737 0 15.4984 0C13.5232 0 11.9219 1.60128 11.9219 3.57656C11.9219 5.55184 13.5232 7.15313 15.4984 7.15313Z" fill="#F5BD4F"/>
+</g>
+<path d="M15.498 0.149414C17.3909 0.149414 18.9256 1.68337 18.9258 3.57617C18.9258 5.46915 17.391 7.00391 15.498 7.00391C13.6052 7.0037 12.0713 5.46902 12.0713 3.57617C12.0715 1.6835 13.6054 0.149625 15.498 0.149414Z" stroke="#D6A243" stroke-width="0.298047"/>
+</g>
+<g id="fullscreen">
+<g filter="url(#filter2_i_0_145)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M27.4203 7.15313C29.3956 7.15313 30.9969 5.55184 30.9969 3.57656C30.9969 1.60128 29.3956 0 27.4203 0C25.445 0 23.8438 1.60128 23.8438 3.57656C23.8438 5.55184 25.445 7.15313 27.4203 7.15313Z" fill="#61C454"/>
+</g>
+<path d="M27.4199 0.149414C29.3128 0.149414 30.8474 1.68337 30.8477 3.57617C30.8477 5.46915 29.3129 7.00391 27.4199 7.00391C25.5271 7.0037 23.9932 5.46902 23.9932 3.57617C23.9934 1.6835 25.5273 0.149625 27.4199 0.149414Z" stroke="#58A942" stroke-width="0.298047"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_i_0_145" x="0" y="0" width="7.15313" height="7.15313" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="1.78828"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.92549 0 0 0 0 0.427451 0 0 0 0 0.384314 0 0 0 1 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_0_145"/>
+</filter>
+<filter id="filter1_i_0_145" x="11.9219" y="0" width="7.15313" height="7.15313" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="1.78828"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.960784 0 0 0 0 0.768627 0 0 0 0 0.317647 0 0 0 1 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_0_145"/>
+</filter>
+<filter id="filter2_i_0_145" x="23.8438" y="0" width="7.15313" height="7.15313" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="1.78828"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.407843 0 0 0 0 0.8 0 0 0 0 0.345098 0 0 0 1 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_0_145"/>
+</filter>
+</defs>
+</svg>

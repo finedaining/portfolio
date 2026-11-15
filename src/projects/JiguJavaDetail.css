@@ -1,0 +1,28 @@
+/* 지구자바 상세 — 공통(nav·슬라이드·스크롤)은 slideKit.css */
+
+/* 앱 슬라이드 본문: 제목 + 설명 */
+.jg__copy {
+  position: absolute;
+  display: flex; flex-direction: column; gap: 100px;
+  color: #000; white-space: nowrap;
+}
+.jg__copy-title {
+  margin: 0;
+  font-size: 39.695px; font-weight: 500; letter-spacing: -0.1588px; line-height: 1.2;
+}
+.jg__copy-body {
+  font-size: 20px; letter-spacing: -0.08px; line-height: 28px;
+}
+.jg__copy-body p { margin: 0; }
+
+/* 앱 소개(초록 배경) 슬라이드: 제목과 설명 간격이 좁고 글씨는 흰색 */
+.jg__copy--light { color: #fff; gap: 27.787px; }
+
+/* 표지 서체: Gmarket Sans가 없으면 Pretendard로 대체 */
+.jg__gmarket { font-family: 'GmarketSans', 'Gmarket Sans', 'Pretendard', sans-serif; }
+
+/* 메인 슬라이드 스크롤 안내: 지구자바 그린 */
+.sk__scroll-hint.jg__hint { background: #178a3b; color: #fff; }
+
+/* 앱 Challenge 슬라이드(초록 배경): 흰 버튼 + 초록 글씨 */
+.sk__scroll-hint.jg__hint--light { background: #fff; color: #178a3b; }

@@ -1,0 +1,27 @@
+/* 카누 상세 — 공통(nav·슬라이드·스크롤)은 slideKit.css */
+
+/* 표지: Problem / Action / Result */
+.kn__par {
+  position: absolute;
+  display: flex; flex-direction: column; gap: 17.041px;
+  color: #fff;
+}
+.kn__par-item { position: relative; }
+.kn__par-h {
+  position: absolute; top: 0; margin: 0;
+  height: 99.238px;
+  display: flex; align-items: center;
+  font-size: 40.096px; font-weight: 700; letter-spacing: -0.1604px;
+}
+.kn__par-b {
+  position: absolute; left: 0; margin: 0;
+  display: flex; flex-direction: column; justify-content: center;
+  font-size: 20.048px; line-height: 28px; letter-spacing: -0.0802px;
+}
+.kn__par-b b { font-weight: 600; }
+
+/* 서체 견본 */
+.kn__inter { font-family: 'Inter', 'Pretendard', sans-serif; }
+
+/* 메인 슬라이드 스크롤 안내: 카누 레드 */
+.sk__scroll-hint.kn__hint { background: #e61e2e; color: #fff; }

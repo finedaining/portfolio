@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@400;500;700&display=swap');
+
+/* 빈티지하우스 상세 — 공통(nav·슬라이드·스크롤)은 slideKit.css */
+
+.vh__tx { position: absolute; margin: 0; white-space: nowrap; }
+.vh__inter { font-family: 'Inter', 'Pretendard', sans-serif; }
+.vh__zen { font-family: 'Zen Old Mincho', 'Noto Serif KR', serif; }
+
+/* 본문: 줄 높이 28px, 줄바꿈은 코드에서 직접 */
+.vh__body {
+  position: absolute; margin: 0; white-space: nowrap;
+  font-size: 19.85px; line-height: 28px; letter-spacing: -0.0794px; color: #000;
+}
+.vh__body p { margin: 0; }
+.vh__body b { font-weight: 700; }
+
+/* 큰 제목: main page / sub page */
+.vh__big {
+  position: absolute; white-space: pre;
+  font-family: 'Zen Old Mincho', 'Noto Serif KR', serif;
+  font-size: 355.9px; line-height: 220px; font-weight: 400; letter-spacing: 0;
+}
+
+/* 스크롤 안내 버튼 */
+.sk__scroll-hint.vh__hint--cream { background: #f1ede4; color: #584738; }
+.sk__scroll-hint.vh__hint--brown { background: #584738; color: #f1ede4; }
