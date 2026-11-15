@@ -9,8 +9,8 @@ import JiguJavaDetail from './projects/JiguJavaDetail'
 import InobelDetail from './projects/InobelDetail'
 import DoodreamDetail from './projects/DoodreamDetail'
 import VintageHouseDetail from './projects/VintageHouseDetail'
-import SubwayWebsite from './projects/SubwayWebsite'
-import RpaWebsite from './projects/RpaWebsite'
+import SubwayDetail from './projects/SubwayDetail'
+import RpaDetail from './projects/RpaDetail'
 import './App.css'
 
 const PROJECTS = [
@@ -456,8 +456,8 @@ const PROJECT_PAGE_MAP = {
   6: (back) => <VintageHouseDetail onBack={back} />,
   7: (back) => <SaveTheChildrenDetail onBack={back} />,
   8: (back) => <KanuDetail onBack={back} />,
-  9: (back) => <SubwayWebsite onBack={back} />,
-  10: (back) => <RpaWebsite onBack={back} />,
+  9: (back) => <SubwayDetail onBack={back} />,
+  10: (back) => <RpaDetail onBack={back} />,
 }
 
 if ('scrollRestoration' in history) history.scrollRestoration = 'manual'
@@ -493,7 +493,7 @@ export default function App() {
   // 페이지 끝 스크롤 시 다음 프로젝트로 이동 (순환)
   // 동해관광(1)·캐스키드슨(2)·지구자바(3)·세이브더칠드런(7)·카누(8)·이노벨(4)·두드림(5)·빈티지하우스(6)는 슬라이드 안에서 스크롤하므로 자동 이동을 쓰지 않는다
   useEffect(() => {
-    if (page === null || page === 1 || page === 2 || page === 3 || page === 4 || page === 5 || page === 6 || page === 7 || page === 8) return
+    if (page === null || page === 1 || page === 2 || page === 3 || page === 4 || page === 5 || page === 6 || page === 7 || page === 8 || page === 9 || page === 10) return
     const idx = PAGE_IDS.indexOf(page)
     const nextId = PAGE_IDS[(idx + 1) % PAGE_IDS.length]
 
