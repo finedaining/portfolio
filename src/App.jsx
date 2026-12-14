@@ -402,7 +402,7 @@ function Contact() {
           </div>
           <div className="contact__links">
             <a href="mailto:kmm0012@gmail.com" className="contact__link">
-              kmm0012@gmail.com
+              
               <span className="contact__link-arrow">↗</span>
             </a>
           </div>
