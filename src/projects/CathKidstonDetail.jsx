@@ -196,7 +196,7 @@ export default function CathKidstonDetail({ onBack }) {
             </div>
             <div className="ck__par-item" style={{ height: 261.44, color: '#fff' }}>
               <h3 className="ck__par-h sk__sf">Action</h3>
-              <p className="ck__par-b" style={{ top: 69.52, width: 668.255, height: 191.924, whiteSpace: 'pre-wrap' }}>
+              <p className="ck__par-b" style={{ top: 96, width: 668.255, height: 191.924, whiteSpace: 'pre-wrap' }}>
                 {`크리스마스 무드를 표현하기 위해 레드 컬러 (#630003)와 그린 컬러(#0C2A10)  를 사용하였습니다. 필기체 타이포그래피를 활용해 크리스마스 트리 형태가 연상되도록 했고, 눈이 내리는 듯한 심볼을 더해 연말 무드를 표현했습니다. 또한 '편지지' 모티브의 UI 오브젝트를 배치하여 사용자가 마치 크리스마스 초대장을 열어보는 듯한 감성적인 무드를 연출했습니다.`}
               </p>
             </div>
