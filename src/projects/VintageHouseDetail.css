@@ -9,7 +9,7 @@
 /* 본문: 줄 높이 28px, 줄바꿈은 코드에서 직접 */
 .vh__body {
   position: absolute; margin: 0; white-space: nowrap;
-  font-size: 19.85px; line-height: 28px; letter-spacing: -0.0794px; color: #000;
+  font-size: 20px; line-height: 28px; letter-spacing: -0.0794px; color: #000;
 }
 .vh__body p { margin: 0; }
 .vh__body b { font-weight: 700; }

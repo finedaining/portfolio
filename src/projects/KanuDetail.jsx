@@ -147,7 +147,7 @@ export default function KanuDetail({ onBack }) {
         <Slide label="카누 설명" bg={GRADIENT} width={SW} height={SH}>
           <Pic src="overview-art.webp" x={0} y={0} w={2086.629} h={1251.777} />
 
-          <div style={{ position: 'absolute', left: 38.08, top: 1054.23, width: 775.721, transform: 'translateY(-50%)', fontSize: 20.244, letterSpacing: -0.081, lineHeight: '28px', color: '#fff' }}>
+          <div style={{ position: 'absolute', left: 38.08, top: 1054.23, width: 775.721, transform: 'translateY(-50%)', fontSize: 20, letterSpacing: -0.081, lineHeight: '28px', color: '#fff' }}>
             <p style={{ margin: 0 }}>PC 버전에서 구성한 카누의 메인 컬러와 모던한 디자인 방향을 유지하면서</p>
             <p style={{ margin: 0 }}>모바일 환경에 맞게 폰트 크기와 화면 배열, 요소 간 간격을 조정하였습니다.</p>
             <p style={{ margin: 0 }}>모바일에서도 카누의 브랜드 이미지와 주요 콘텐츠가 자연스럽게 전달될 수 있도록</p>

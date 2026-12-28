@@ -101,12 +101,12 @@ export function DesignComment({ base, left, top, lines, size, ls, textLeft, text
       <T x={86.16} y={35.03} mid size={30} weight={300} ls={-0.12} color="#d9d9d9">design point</T>
       <div
         style={{
-          position: 'absolute', left: textLeft, top: textTop, width: textW, height: textH,
+          position: 'absolute', left: textLeft, top: textTop, width: size < 19 ? 368 : textW, height: textH,
           transform: 'translateY(-50%)', display: 'flex', flexDirection: 'column', justifyContent: 'center',
-          fontSize: size, letterSpacing: ls, color: '#000', lineHeight: 'normal',
+          fontSize: 20, letterSpacing: -0.08, color: '#000', lineHeight: '26px', wordBreak: 'keep-all',
         }}
       >
-        {lines.map((l) => <p key={l} style={{ margin: 0 }}>{l}</p>)}
+        {(size < 19 ? [lines.join(' ')] : lines).map((l) => <p key={l} style={{ margin: 0 }}>{l}</p>)}
       </div>
     </div>
   )

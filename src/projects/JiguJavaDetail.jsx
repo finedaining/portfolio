@@ -213,7 +213,7 @@ export default function JiguJavaDetail({ onBack }) {
             <p style={{ margin: 0, height: 50.612, display: 'flex', alignItems: 'center', fontFamily: "'Inter', 'Pretendard', sans-serif", fontSize: 34.733, letterSpacing: -0.1389 }}>
               지구자바 (zigu zava) 브랜드 런칭
             </p>
-            <div style={{ marginTop: 40, fontSize: 19.848, letterSpacing: -0.0794, lineHeight: '28px', width: 890.224 }}>
+            <div style={{ marginTop: 40, fontSize: 20, letterSpacing: -0.0794, lineHeight: '28px', width: 890.224 }}>
               <p style={{ margin: 0 }}>지구자바는 <b style={{ fontWeight: 700 }}>지구를 위한 지속 가능한 삶을 지향하는 친환경 제로 웨이스트 브랜드</b>입니다.</p>
               <p style={{ margin: 0 }}>윤리적인 소비와 환경 보호를 핵심 가치로 삼아 일상에서 쉽게 실천할 수 있는 친환경 굿즈를 제공하고,</p>
               <p style={{ margin: 0 }}>다양한 캠페인을 통해 제로 웨이스트 문화를 확산시킵니다. 지구자바는 작은 변화가 큰 변화를 만든다는 믿음으로</p>

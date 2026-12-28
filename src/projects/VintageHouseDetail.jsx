@@ -107,7 +107,7 @@ function Point({ left, top, lines }) {
       <img src={`${BASE}/2a0a1.svg`} alt="" style={{ position: 'absolute', left: 418.22, top: 18.87, width: 31.445, height: 31.445 }} />
       <img src={`${BASE}/4d612.svg`} alt="" style={{ position: 'absolute', left: 7.34, top: 13.63, width: 44.023, height: 41.948 }} />
       <p className="sk__sf vh__tx" style={{ left: 86.16, top: 17, fontSize: 30, fontWeight: 300, letterSpacing: -0.12, color: '#d9d9d9', lineHeight: '36px' }}>design point</p>
-      <div style={{ position: 'absolute', left: 86.16, top: PAD_TOP, fontSize: 19.913, letterSpacing: -0.0797, color: '#000', lineHeight: `${LH}px`, whiteSpace: 'nowrap' }}>
+      <div style={{ position: 'absolute', left: 86.16, top: PAD_TOP, fontSize: 20, letterSpacing: -0.0797, color: '#000', lineHeight: `${LH}px`, whiteSpace: 'nowrap' }}>
         {lines.map((l) => <p key={l} style={{ margin: 0 }}>{l}</p>)}
       </div>
     </div>

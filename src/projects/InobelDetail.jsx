@@ -240,7 +240,7 @@ export default function InobelDetail({ onBack }) {
           <Tx x={39} y={74.5} h={38} size={32} weight={700}>이노벨</Tx>
           <Tx x={39} y={162.5} h={98} size={120} weight={500} ls={0}>Branding</Tx>
           <Tx x={39} y={347.5} h={50.6} size={34.733} font="inter">이노벨 (Innovelle) 브랜드 런칭</Tx>
-          <div style={{ position: 'absolute', left: 39, top: 438.1, width: 720, fontSize: 19.848, letterSpacing: -0.0794, lineHeight: '28px', color: '#000', whiteSpace: 'nowrap' }}>
+          <div style={{ position: 'absolute', left: 39, top: 438.1, width: 720, fontSize: 20, letterSpacing: -0.0794, lineHeight: '28px', color: '#000', whiteSpace: 'nowrap' }}>
             <p style={{ margin: 0 }}>이노벨(InnoVelle)은 <b>클린 뷰티와 퓨어 뷰티</b>의 가치를 지키며</p>
             <p style={{ margin: 0 }}>피부와 지구를 위한 건강한 뷰티 솔루션을 제공합니다.</p>
             <p style={{ margin: 0 }}>깨끗한 성분과 투명한 제조 과정을 통해 인체에 유해한 성분을 배제하고,</p>

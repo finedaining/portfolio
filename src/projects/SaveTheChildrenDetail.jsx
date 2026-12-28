@@ -154,10 +154,10 @@ export default function SaveTheChildrenDetail({ onBack }) {
             <Par title="Problem" w={668.697} headW={219.227} size={20} color="#000">
               <b>배너 부분의 문구가 단조로워</b> 기관 고유의 감성적인 분위기가 와닿지 않았습니다. 또한 후원 참여를 유도하는 메시지와 전문적인 인상을 주기 위한 <b>비주얼 요소들이 부족</b>하다고 느껴졌습니다.
             </Par>
-            <Par title="Action" w={683} headW={199} size={18} color="#2c2f26">
+            <Par title="Action" w={683} headW={199} size={20} color="#2c2f26">
               <b>신뢰감과 따뜻함을</b> 동시에 주기 위해 베이비블루 컬러(#B4C5CC)를 메인 컬러, 로고 컬러를 서브 컬러로 선정하였습니다. <b>아이들과 기관의 생생한 모습을 담은 이미지</b>를 적극적으로 배치하고, 후원을 독려하는 메시지를 더해 전문적이면서도 감성적인 느낌을 주고자 했습니다.
             </Par>
-            <Par title="Result" w={683} headW={199} size={18} color="#000" pre>
+            <Par title="Result" w={683} headW={199} size={20} color="#000" pre>
               아이들의 순수한 모습과 신뢰감을 주는 기관의 이미지가 조화롭게 어우러져, 후원자들에게 따뜻한 <b>진정성</b>을 효과적으로 전달할 수 있게 되었습니다. 그리고 <b>정돈된 타이포그래피와 베이비블루 톤앤매너</b>를 통해 한눈에 메시지가 읽히는 디자인을 완성했습니다.
             </Par>
           </div>
