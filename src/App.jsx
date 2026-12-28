@@ -120,7 +120,7 @@ const PROJECTS = [
 ]
 
 const FILTER_OPTIONS = [
-  { value: 'all', label: 'All', count: 10 },
+  { value: 'all', label: 'All', count: 8 },
   { value: 'redesign', label: 'Re-design', count: 4 },
   { value: 'branding', label: 'Branding', count: 2 },
   { value: 'frontend', label: 'Frontend dev', count: 2 }
@@ -393,16 +393,19 @@ function Contact() {
         <div className="contact__body">
           <div>
             <h2 className="contact__title">
-              Let's<br />work<br />together
+              Thank<br />You<br />
             </h2>
             <p className="contact__tagline">
-              새로운 프로젝트, 협업 제안, 또는 궁금한 점이<br />
-              있으시면 편하게 연락 주세요.
+              읽어주셔서 감사합니다.<br />
             </p>
           </div>
           <div className="contact__links">
             <a href="mailto:kmm0012@gmail.com" className="contact__link">
-              
+              kmm0012@gmail.com
+              <span className="contact__link-arrow">↗</span>
+            </a>
+            <a href="tel:010-2388-4241" className="contact__link">
+              010-2388-4241
               <span className="contact__link-arrow">↗</span>
             </a>
           </div>

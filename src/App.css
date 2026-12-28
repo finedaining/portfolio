@@ -21,7 +21,7 @@
 
 .nav__logo {
   font-family: 'Pretendard', sans-serif;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 800;
   letter-spacing: .12em;
   text-transform: uppercase;
@@ -36,7 +36,7 @@
 
 .nav__link {
   font-family: 'Pretendard', sans-serif;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 400;
   color: #0F0E0D;
   letter-spacing: .03em;
@@ -122,7 +122,7 @@
 
 .hero__skill {
   font-family: 'Pretendard', sans-serif;
-  font-size: 14px;
+  font-size: 16px;
   text-decoration: underline;
   text-underline-offset: 4px;
   text-decoration-thickness: 1px;
@@ -162,7 +162,7 @@
 .hero__name-label {
   display: inline-block;
   font-family: 'Pretendard', sans-serif;
-  font-size: 12px;
+  font-size: 14px;
   text-decoration: underline;
   text-underline-offset: 3px;
   text-decoration-thickness: 1px;
@@ -215,7 +215,7 @@
 }
 
 .about__body {
-  font-size: 15px;
+  font-size: 17px;
   line-height: 1.6;
   color: #787472;
   max-width: 550px;
@@ -296,7 +296,7 @@
   left: 50%;
   transform: translateX(-50%);
   font-family: 'Pretendard', sans-serif;
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: .08em;
   white-space: nowrap;
   color: #787472;
@@ -367,12 +367,12 @@
 
 .profile__label {
   font-family: 'Pretendard', sans-serif;
-  font-size: 13px;
+  font-size: 15px;
   color: #9A9591;
 }
 
 .profile__value {
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 400;
   line-height: 1.0;
   color: #0F0E0D;
@@ -445,7 +445,7 @@
 }
 
 .skill__name {
-  font-size: 12px;
+  font-size: 14px;
   color: #474747;
 }
 
@@ -465,7 +465,7 @@
 
 .works__count-txt {
   font-family: 'Pretendard', sans-serif;
-  font-size: 13px;
+  font-size: 15px;
   color: #ADADAB;
   margin-top: 8px;
   letter-spacing: .04em;
@@ -529,7 +529,7 @@
 .wcard__cat {
   display: block;
   font-family: 'Pretendard', sans-serif;
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: .1em;
   text-transform: uppercase;
@@ -559,14 +559,14 @@
   padding-top: 18px;
 
   font-family: 'Pretendard', sans-serif;
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 600;
   letter-spacing: .04em;
   color: #ADADAB;
 }
 
 .wcard__desc {
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.75;
   color: #787472;
   margin-bottom: 16px;
@@ -581,7 +581,7 @@
 
 .wcard__tag {
   font-family: 'Pretendard', sans-serif;
-  font-size: 12px;
+  font-size: 14px;
   color: #787472;
   border: 1px solid rgba(15, 14, 13, .1);
   padding: 5px 12px;
@@ -593,7 +593,7 @@
 .contact__body {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-start;
   flex: 1;
 }
 
@@ -607,7 +607,7 @@
 }
 
 .contact__tagline {
-  font-size: 15px;
+  font-size: 17px;
   color: #787472;
   margin-top: 52px;
   word-break: keep-all;
@@ -619,6 +619,7 @@
   display: flex;
   flex-direction: column;
   gap: 10px;
+  margin-top: 32px;
 }
 
 .contact__link {
@@ -626,7 +627,7 @@
   align-items: center;
   gap: 10px;
   font-family: 'Pretendard', sans-serif;
-  font-size: 15px;
+  font-size: 17px;
   text-decoration: underline;
   text-underline-offset: 4px;
   text-decoration-thickness: 1px;
@@ -641,12 +642,13 @@
 }
 
 .contact__link-arrow {
-  font-size: 12px;
+  font-size: 14px;
   opacity: .5;
 }
 
 .contact__bottom {
   display: flex;
+  margin-top: auto;
   justify-content: space-between;
   align-items: flex-end;
   border-top: 1px solid rgba(15, 14, 13, .1);
@@ -655,14 +657,14 @@
 
 .contact__copy {
   font-family: 'Pretendard', sans-serif;
-  font-size: 12px;
+  font-size: 14px;
   color: #ADADAB;
   letter-spacing: .04em;
 }
 
 .contact__top {
   font-family: 'Pretendard', sans-serif;
-  font-size: 12px;
+  font-size: 14px;
   color: #787472;
   letter-spacing: .04em;
   text-decoration: underline;
@@ -782,7 +784,7 @@
 
 .detail__back {
   font-family: 'Pretendard', sans-serif;
-  font-size: 13px;
+  font-size: 15px;
   letter-spacing: .03em;
   color: #0F0E0D;
   cursor: pointer;
@@ -809,7 +811,7 @@
 
 .detail__nav-logo {
   font-family: 'Pretendard', sans-serif;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 800;
   letter-spacing: .12em;
   text-transform: uppercase;
@@ -857,7 +859,7 @@
 .detail__hero-cat {
   display: block;
   font-family: 'Pretendard', sans-serif;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 700;
   letter-spacing: .1em;
   text-transform: uppercase;
@@ -898,14 +900,14 @@
 
 .detail__meta-label {
   font-family: 'Pretendard', sans-serif;
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: .08em;
   text-transform: uppercase;
   color: #ADADAB;
 }
 
 .detail__meta-val {
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 600;
 }
 
@@ -917,7 +919,7 @@
 
 .detail__meta-tag {
   font-family: 'Pretendard', sans-serif;
-  font-size: 12px;
+  font-size: 14px;
   color: #787472;
   border: 1px solid rgba(15, 14, 13, .12);
   padding: 4px 12px;
@@ -932,7 +934,7 @@
 
 .detail__desc-title {
   font-family: 'Pretendard', sans-serif;
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: .08em;
   text-transform: uppercase;
   color: #ADADAB;
@@ -962,7 +964,7 @@
   background: rgba(15, 14, 13, .06) !important;
   color: #ADADAB;
   font-family: 'Pretendard', sans-serif;
-  font-size: 13px;
+  font-size: 15px;
   letter-spacing: .05em;
 }
 
@@ -1005,7 +1007,7 @@
 
 .detail__next-label {
   font-family: 'Pretendard', sans-serif;
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: .08em;
   text-transform: uppercase;
   color: #ADADAB;
@@ -1020,7 +1022,7 @@
 
 .detail__next-cat {
   font-family: 'Pretendard', sans-serif;
-  font-size: 12px;
+  font-size: 14px;
   color: #ADADAB;
 }
 
