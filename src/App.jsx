@@ -234,7 +234,7 @@ function About() {
         <div className="about__layout">
           <div className="about__sticky">
             <div className="about__top-row">
-              <h2 className="about__title">About<br />me</h2>
+              <h2 className="about__title">About<br />Me</h2>
               <div className="about__photo">
                 <span className="about__photo-frame">
                   <img src="/images/about/kimdain.jpg" alt="김다인 프로필 사진" />
