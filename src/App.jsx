@@ -13,7 +13,7 @@ import './App.css'
 
 const PROJECTS = [
   {
-    id: 1, cat: 'redesign', catLabel: 'Re-design',
+    id: 1, cat: 'redesign', catLabel: 'Re-Design',
     title: '동해관광',
     desc: '복잡했던 동해관광 웹사이트 리디자인 프로젝트. \n 많은 정보량을 정리하여 한눈에 찾아볼 수 있도록 바꾸고, 동해 바다를 연상시키는 블루 컬러 위주의 디자인으로 깔끔하고 청량한 분위기의 웹으로 재탄생시켰습니다.',
     tags: ['메인 Web', '서브 Web'],
@@ -27,7 +27,7 @@ const PROJECTS = [
     ],
   },
   {
-    id: 2, cat: 'redesign', catLabel: 'Re-design',
+    id: 2, cat: 'redesign', catLabel: 'Re-Design',
     title: '캐스키드슨',
     desc: '라이프스타일 브랜드의 온라인 상세페이지 리디자인 프로젝트. 오프라인 패키지가 가진 독창적인 감성을 온라인 화면에도 동일하게 녹여내어 톤앤매너를 맞췄습니다. 브랜드 특유의 아늑한 분위기를 살려 몰입감을 높이고 한층 매끄러운 구매 플로우를 구축했습니다.',
     tags: ['상세페이지'],
@@ -40,7 +40,7 @@ const PROJECTS = [
     ],
   },
   {
-    id: 7, cat: 'redesign', catLabel: 'Re-design',
+    id: 7, cat: 'redesign', catLabel: 'Re-Design',
     title: '세이브 더 칠드런',
     desc: '세이브 더 칠드런의 메인 페이지 리디자인 프로젝트. 단조로웠던 배너 문구와 부족했던 비주얼 요소를 보완했습니다. 아이들과 기관의 생생한 모습을 담은 이미지를 적극 배치해 신뢰감과 따뜻함을 동시에 전달하는 웹 사이트로 완성했습니다.',
     tags: ['메인 Web', '모바일 Web'],
@@ -53,7 +53,7 @@ const PROJECTS = [
     ],
   },
   {
-    id: 8, cat: 'redesign', catLabel: 'Re-design',
+    id: 8, cat: 'redesign', catLabel: 'Re-Design',
     title: '카누',
     desc: '커피 브랜드 카누의 메인 페이지 리디자인 프로젝트. 시그니처인 블랙&레드 컬러가 충분히 드러나지 않던 점을 개선하기 위해 헤더 요소와 카테고리 아이콘을 단순화하고 레이아웃을 정리했습니다. 레시피와 브랜드 감성 섹션을 추가해 콘텐츠를 확장했습니다. 카누만의 모던함을 살린 PC, 모바일 웹으로 리디자인했습니다.',
     tags: ['메인 Web', '모바일 Web'],
@@ -217,7 +217,7 @@ function Hero() {
           <div className="hero__right">
             <HeroDeco />
             <div className="hero__name-block">
-              <span className="hero__name-label">about me</span>
+              <span className="hero__name-label">About Me</span>
               <p className="hero__name">KIM DAIN</p>
             </div>
           </div>
