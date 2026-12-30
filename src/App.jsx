@@ -121,9 +121,9 @@ const PROJECTS = [
 
 const FILTER_OPTIONS = [
   { value: 'all', label: 'All', count: 8 },
-  { value: 'redesign', label: 'Re-design', count: 4 },
+  { value: 'redesign', label: 'Re-Design', count: 4 },
   { value: 'branding', label: 'Branding', count: 2 },
-  { value: 'frontend', label: 'Frontend dev', count: 2 }
+  { value: 'frontend', label: 'Frontend Dev', count: 2 }
 ]
 
 const EDUCATION = [
