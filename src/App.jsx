@@ -206,7 +206,7 @@ function Hero() {
         <div className="hero__grid">
           <div className="hero__left">
             <h1 className="hero__title">
-              2026<br />portfolio
+              2027<br />portfolio
             </h1>
             <ul className="hero__skills">
               <li><a className="hero__skill" href="#works">web-design</a></li>
