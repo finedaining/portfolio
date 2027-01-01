@@ -206,7 +206,7 @@ function Hero() {
         <div className="hero__grid">
           <div className="hero__left">
             <h1 className="hero__title">
-              2027<br />portfolio
+              2027<br />Portfolio
             </h1>
             <ul className="hero__skills">
               <li><a className="hero__skill" href="#works">web-design</a></li>
@@ -410,7 +410,7 @@ function Contact() {
             </a>
           </div>
           <div className="contact__bottom">
-            <span className="contact__copy">© 2026 Kim Dain. All rights reserved.</span>
+            <span className="contact__copy">© 2027 Kim Dain. All rights reserved.</span>
           </div>
         </div>
       </div>
